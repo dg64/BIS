@@ -23,7 +23,7 @@ Question 4              9/12
                         Saying that skimming pricinc ensures that the costs are covered is
                         a serious mistake. Businesses do no sell under cost, unless they 
                         decide to use Loss Leader or Predatory pricing. Even when the price
-                        is lovered, during the maturity phase, the price must generate a profit.
+                        is lowered, during the maturity phase, the price must generate a profit.
 
 Total Score             24/30 80% Grade A
 
