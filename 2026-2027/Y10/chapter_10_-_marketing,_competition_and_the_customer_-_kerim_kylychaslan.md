@@ -29,7 +29,7 @@ Question 2
 
             e           6/6
                         I disagree with your idea, but I accept it because your
-                        argumented it with the stimulus material.
+                        supported it with the stimulus material.
 
 Total Score             36/40 90% Grade A*
 
