@@ -39,6 +39,7 @@ Question 2
                         No answer
 
             e           0/6
+                        No answer
 
 Total Score             10/40 25% Grade G
 
