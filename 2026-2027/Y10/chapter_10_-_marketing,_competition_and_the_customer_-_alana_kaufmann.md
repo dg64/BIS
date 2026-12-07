@@ -14,8 +14,8 @@ Question 1
                         - Charge high prices
 
             d           0/6
-                        The qyestion was about improving customer loyalty, and in the second part of
-                        your answer yoy state "improve customer loyalty".
+                        The question was about improving customer loyalty, and in the second part of
+                        your answer you state "improve customer loyalty".
                         In the first part of your answer you mention an increase of market share, but
                         PureSlip works in a niche market.
                         - Improve customer relationship
