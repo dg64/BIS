@@ -1,4 +1,4 @@
-# Chapter 10 - Marketing Competition and the Customer - Antonina Strycharska
+# Chapter 10 - Marketing, Competition and the Customer - Antonina Strycharska
 
 Question 1
 
