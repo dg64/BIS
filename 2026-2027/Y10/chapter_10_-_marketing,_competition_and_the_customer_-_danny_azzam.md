@@ -21,7 +21,7 @@ Question 2
 
             c           0/4
                         No answer
-                        Big brands can afford to spend more in marketin
+                        Big brands can afford to spend more in marketing
                         Other niche brands will compete for the same small portion
                         of the market
                         
